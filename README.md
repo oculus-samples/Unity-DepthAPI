@@ -4,7 +4,7 @@ Depth API exposes to applications real-time, per-eye, per-frame, environment dep
 This repository shows how Depth API can be used to implement dynamic occlusions.
 This technique is essential for rendering believable visual interactions between virtual and physical content in your apps, enabling a more coherent sense of reality for your users.
 
-This README targets **Meta XR SDK v209**.
+This README targets **Meta XR SDK v210**.
 
 You can learn more in the [Depth API overview](https://developers.meta.com/horizon/documentation/unity/unity-depthapi-overview/).
 
@@ -13,7 +13,7 @@ While building mixed reality experiences, we highly recommend evaluating your co
 
 ## Upcoming BiRP retirement
 
-In a future update after v209, the **BiRP sample project (`DepthAPI-BiRP`) will be removed and archived**, and the **BiRP shaders package (`com.meta.xr.depthapi`) will be archived and no longer supported**. BiRP remains available in v209; we recommend URP for new projects.
+In a future update, the **BiRP sample project (`DepthAPI-BiRP`) will be removed and archived**, and the **BiRP shaders package (`com.meta.xr.depthapi`) will be archived and no longer supported**. BiRP remains available in this release; we recommend URP for new projects.
 
 ## Table of Contents
 - [Upcoming BiRP retirement](#upcoming-birp-retirement)
@@ -54,7 +54,7 @@ This repository contains two occlusion implementations: hard occlusion and soft 
 ## Depth API Requirements
 
 * **Unity 6 (6000.3.10f1)**.
-* **Meta XR Core SDK v209**.
+* **Meta XR Core SDK v210**.
 * **Meta Quest 3, Meta Quest 3S, or Meta VR Glasses**.
 
 All required packages are already configured in the sample projects; no manual package installation is needed. To add Depth API to an existing project, follow [Implementing Depth API](#implementing-depth-api).
@@ -402,9 +402,9 @@ For testing in the Editor over Meta Quest Link, enable **Settings > Developer > 
 
 ### 13. Updating from pre v67 version of Depth API
 
-Depth API's runtime implementation moved into Meta XR Core SDK in v67. When migrating an older project to the v209 setup:
+Depth API's runtime implementation moved into Meta XR Core SDK in v67. When migrating an older project to the v210 setup:
 
-* Install Meta XR Core SDK v209 and the support packages for your render pipeline, if needed.
+* Install Meta XR Core SDK v210 and the support packages for your render pipeline, if needed.
 * Replace `EnvironmentDepthTextureProvider` and `EnvironmentDepthOcclusionController` with a single `EnvironmentDepthManager` component. Scripts should use the `Meta.XR.EnvironmentDepth` namespace.
 * Replace `SetEnvironmentDepthEnabled(bool)` with the manager's `enabled` property, `EnableOcclusionType(...)` with `OcclusionShadersMode`, and `RemoveHands(bool)` with the `RemoveHands` property.
 * Check `EnvironmentDepthManager.IsSupported` before enabling depth, and `IsDepthAvailable` before using its data.
