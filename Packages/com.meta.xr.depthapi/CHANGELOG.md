@@ -1,3 +1,6 @@
+# 210.0.0
+* Fix SRP Batcher compatibility for the URP OcclusionCutout shader.
+
 # 205.1.0
 * Fix Unity 6.6 shader version guards incorrectly matching earlier Unity 6 patch releases.
 

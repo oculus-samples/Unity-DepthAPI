@@ -62,9 +62,11 @@ Shader "Meta/EnvironmentDepth/URP/OcclusionCutoutURP"
 
             TEXTURE2D(_MainTex);
             SAMPLER(sampler_MainTex);
-            float4 _MainTex_ST;
 
-            float _EnvironmentDepthBias;
+            CBUFFER_START(UnityPerMaterial)
+                float4 _MainTex_ST;
+                float _EnvironmentDepthBias;
+            CBUFFER_END
 
             v2f vert (appdata v) {
                 v2f o = (v2f)0;
